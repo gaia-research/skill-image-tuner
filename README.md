@@ -250,6 +250,10 @@ You don't need Gaia to use this. The installer is plain bash and the skill files
 
 ---
 
+## Development
+
+Pre-push check for installer changes (offline, temp dir only): `tests/install-piped.sh`
+
 ## License
 
 MIT © [Gaia Research](https://github.com/gaia-research)
